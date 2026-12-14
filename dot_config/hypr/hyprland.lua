@@ -220,6 +220,7 @@ hl.bind("SUPER + mouse_down", hl.dsp.focus({ workspace = "m+1" }))
 hl.bind("SUPER + mouse:272", function()
     if not fullscreen_bar_up or not hl.get_active_workspace().has_fullscreen then
         hl.dispatch(hl.dsp.window.drag())
+        return
     end
     return { ok = false }
 end, { mouse = true, auto_consuming = true })
